@@ -1,2 +1,2 @@
 # AlFathBerkarya
-Platform Komunitas AlFath
+Platform Komunitas Al-Fath
